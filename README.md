@@ -1,6 +1,8 @@
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1026,50:2563EB,100:00C2FF&amp;height=220&amp;section=header&amp;text=Inacio%20Mingotti&amp;fontSize=45&amp;fontColor=FFFFFF&amp;animation=fadeIn" alt="Banner Inácio Mingotti" />
+ <h3 align="center">Application Developer | Dynamics 365 &amp; Power Platform</h3>
+
 
 <a href="https://www.linkedin.com/in/in%C3%A1cio-mingotti/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/inaciomingotti"><img src="https://img.shields.io/badge/GitHub-inaciomingotti-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -15,7 +17,7 @@ Olá! Sou **Inácio Mingotti**, **Application Developer na Semantix | an Atos Co
 
 Minha trajetória une **desenvolvimento de software e visão de processos de negócio**. Antes de migrar para tecnologia, construí mais de **10 anos de experiência em logística e operações**, trabalhando com análise de processos, melhoria contínua e colaboração entre áreas. Também participei da **implantação do SAP na Ricoh Brasil**, apoiando a validação de dados e a homologação de processos.
 
-Hoje aplico essa bagagem na construção e customização de soluções corporativas, especialmente com **Dynamics 365, Dataverse, JavaScript, C# e automações**. Sou formado em **Análise e Desenvolvimento de Sistemas pela UNINOVE** e sigo aprofundando meus conhecimentos no ecossistema Microsoft.
+Hoje aplico essa experiência na construção e customização de soluções corporativas, especialmente com **Dynamics 365, Dataverse, JavaScript, C# e automações**. Sou formado em **Análise e Desenvolvimento de Sistemas pela UNINOVE** e sigo aprofundando meus conhecimentos no ecossistema Microsoft.
 
 - 🔧 **Atuação:** customizações de formulários, regras de negócio, permissões e desenvolvimento no Dynamics 365.
 - 🔄 **Soluções:** Power Apps, Power Automate, Dataverse e integrações.
